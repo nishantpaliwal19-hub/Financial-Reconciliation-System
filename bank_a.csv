@@ -1,0 +1,9 @@
+transaction_id,date,amount,sender,receiver,status
+T1001,2026-12-01,5000,Rahul,Priya,Success
+T1002,2026-12-01,2000,Amit,Neha,Success
+T1003,2026-12-02,3000,Karan,Riya,Success
+T1004,2026-12-02,1500,Sneha,Arjun,Pending
+T1005,2026-12-03,7500,Mohit,Simran,Success
+T1006,2026-12-03,1200,Asha,Dev,Success
+T1007,2026-12-04,4500,Ravi,Pooja,Success
+T1008,2026-12-04,900,Isha,Aman,Failed
